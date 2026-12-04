@@ -3,7 +3,7 @@
 using namespace std;
 
 class LinkedList {
-private:
+public:
     struct Node {
         int data;
         Node* next;
@@ -17,7 +17,6 @@ private:
         b->data = temp;
     }
 
-public:
     LinkedList() {
         head = NULL;
     }
